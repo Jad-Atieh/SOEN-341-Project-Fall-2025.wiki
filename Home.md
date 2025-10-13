@@ -5,7 +5,7 @@ Date : 3/10/25
 Attendees : Harshitaa, Thanusan
 
 Discussion Points
-# Django Project Creation
-# Understanding Django framework
-# Research on django, connecting backend and databse
+Django Project Creation
+Understanding Django framework
+Research on django, connecting backend and databse
 
