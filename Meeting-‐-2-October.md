@@ -1,6 +1,6 @@
 Meeting Minutes
 
-Attendees - All
+Member Present - All
 Date - 2/10/24
 
 Discussion Points
