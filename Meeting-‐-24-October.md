@@ -1,6 +1,7 @@
 Meeting minutes Date : 24/10/25
 
-Presentees : Harshitaa, Thanusan
+Presentees : Harshitaa, Thanusan, Jaad (for 1 hour)
+Time - 3h30 mins
 
 Divided the work for sprint 3 for the team. Attaching the google document below.
 
